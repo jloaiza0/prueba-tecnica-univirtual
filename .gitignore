@@ -1,0 +1,14 @@
+# Credenciales (la plantilla .env.example sí se sube)
+.env
+.env.local
+
+# Dependencias de Node
+node_modules/
+
+# Configuración local de la CLI de Vercel
+.vercel/
+
+# Sistema operativo y editor
+.DS_Store
+Thumbs.db
+.vscode/
