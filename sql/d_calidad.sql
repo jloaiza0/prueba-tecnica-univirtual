@@ -1,6 +1,6 @@
 -- (d) Calidad de los datos.
 -- Cada bloque es una verificación. Los que devuelven filas son hallazgos; los que dan 0, reglas que se cumplen.
--- Las correcciones se proponen al final, comentadas: no se ejecutan sobre el extracto.
+-- Las correcciones se proponen al final comentadas
 
 -- 1. Correos que no están normalizados (mayúsculas o espacios alrededor).
 --    Hallazgo: id 59 (en mayúsculas y con espacios) e id 60 (D mayúscula).
@@ -10,7 +10,6 @@ WHERE correo <> LOWER(TRIM(correo));
 
 -- 2. Estudiantes duplicados: mismo correo una vez normalizado.
 --    Hallazgo: 5 y 59 (Miguel Cardona), 18 y 60 (Daniela López). Coinciden nombre y ciudad.
---    Comparando el correo tal cual no se detectan, porque en PostgreSQL el texto distingue mayúsculas.
 SELECT LOWER(TRIM(correo))                         AS correo_normalizado,
        STRING_AGG(id_estudiante::text, ', ' ORDER BY id_estudiante) AS ids,
        STRING_AGG(DISTINCT nombres || ' ' || apellidos || ' (' || ciudad || ')', ' | ') AS personas
@@ -26,8 +25,9 @@ WHERE m.id_estudiante IN (59, 60)
 ORDER BY m.id_matricula;
 
 -- 4. Nota registrada sin que el estudiante haya ingresado nunca al curso.
---    Hallazgo: 14 matrículas. O falta el último acceso, o la nota se cargó por error.
---    No se puede saber cuál desde el extracto: se reporta para revisarlo con el docente.
+--    Hallazgo: 14 matrículas. 
+--    O falta el último acceso, o la nota se cargó por error.
+--    Resulta inconsistente que si el estudiante nunca ingresó, tenga nota.
 SELECT m.id_matricula, m.id_estudiante, c.codigo, m.fecha_matricula, m.nota_actual
 FROM matriculas m
 JOIN cursos c ON c.id_curso = m.id_curso
