@@ -1,0 +1,48 @@
+ id_estudiante | nombres | apellidos |         correo_original          
+---------------+---------+-----------+----------------------------------
+            59 | Miguel  | Cardona   | [  MIGUEL.CARDONA97@UTP.EDU.CO ]
+            60 | Daniela | López     | [Daniela.lopez52@utp.edu.co]
+(2 rows)
+
+     correo_normalizado      |  ids   |           personas           
+-----------------------------+--------+------------------------------
+ daniela.lopez52@utp.edu.co  | 18, 60 | Daniela López (Armenia)
+ miguel.cardona97@utp.edu.co | 5, 59  | Miguel Cardona (La Virginia)
+(2 rows)
+
+ id_matricula | id_estudiante | id_curso | fecha_matricula | ultimo_acceso | nota_actual 
+--------------+---------------+----------+-----------------+---------------+-------------
+          132 |            59 |        2 | 2026-08-18      | 2026-10-23    |         2.0
+          133 |            59 |        7 | 2026-08-12      | 2026-11-01    |         4.6
+          134 |            60 |        5 | 2026-08-12      | 2026-11-12    |         1.7
+(3 rows)
+
+ id_matricula | id_estudiante | codigo  | fecha_matricula | nota_actual 
+--------------+---------------+---------+-----------------+-------------
+            1 |             1 | POS-520 | 2026-08-13      |         3.1
+            2 |             1 | PRE-205 | 2026-08-01      |         3.9
+           23 |            11 | CON-022 | 2026-08-18      |         3.7
+           42 |            21 | POS-520 | 2026-08-13      |         3.7
+           45 |            22 | POS-501 | 2026-08-11      |         4.3
+           49 |            25 | CON-010 | 2026-08-14      |         3.5
+           70 |            33 | CON-022 | 2026-08-10      |         4.8
+           82 |            37 | PRE-101 | 2026-08-16      |         3.0
+           94 |            42 | PRE-310 | 2026-08-09      |         3.8
+          111 |            49 | PRE-205 | 2026-08-16      |         5.0
+          115 |            52 | POS-520 | 2026-08-09      |         3.6
+          117 |            53 | PRE-101 | 2026-08-08      |         4.5
+          120 |            54 | CON-010 | 2026-08-16      |         4.4
+          122 |            55 | PRE-101 | 2026-08-07      |         4.7
+(14 rows)
+
+              regla              | filas 
+---------------------------------+-------
+ acceso anterior a la matrícula  |     0
+ acceso posterior al corte       |     0
+ matrícula posterior al corte    |     0
+ nota fuera de 0.0 a 5.0         |     0
+ estudiante repetido en un curso |     0
+ código de curso repetido        |     0
+ espacios en nombres o ciudad    |     0
+(7 rows)
+

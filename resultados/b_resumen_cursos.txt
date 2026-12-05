@@ -1,0 +1,12 @@
+ codigo  |            curso            | matriculados | nota_promedio | sin_nota 
+---------+-----------------------------+--------------+---------------+----------
+ CON-010 | Excel Intermedio            |           14 |          3.16 |        0
+ CON-022 | Diseño Instruccional        |           16 |          2.99 |        1
+ CON-030 | Introducción a Python       |            0 |               |        0
+ POS-501 | Gestión de Proyectos TI     |           20 |          3.43 |        2
+ POS-520 | Analítica de Datos          |           22 |          3.17 |        0
+ PRE-101 | Fundamentos de Programación |           25 |          3.26 |        2
+ PRE-205 | Bases de Datos I            |           17 |          3.48 |        1
+ PRE-310 | Estadística Aplicada        |           20 |          3.36 |        0
+(8 rows)
+

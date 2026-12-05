@@ -1,0 +1,7 @@
+ codigo  |        curso         | matriculados | en_riesgo | porcentaje_riesgo 
+---------+----------------------+--------------+-----------+-------------------
+ POS-520 | Analítica de Datos   |           22 |        14 |              63.6
+ CON-022 | Diseño Instruccional |           16 |        10 |              62.5
+ PRE-205 | Bases de Datos I     |           17 |        10 |              58.8
+(3 rows)
+
