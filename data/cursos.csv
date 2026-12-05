@@ -1,0 +1,9 @@
+id_curso,codigo,nombre,programa,docente
+1,PRE-101,Fundamentos de Programación,Pregrado,Laura Méndez
+2,PRE-205,Bases de Datos I,Pregrado,Carlos Ríos
+3,PRE-310,Estadística Aplicada,Pregrado,Ana Gómez
+4,POS-501,Gestión de Proyectos TI,Posgrado,Jorge Salazar
+5,POS-520,Analítica de Datos,Posgrado,Diana Ospina
+6,CON-010,Excel Intermedio,Continua,Felipe Arango
+7,CON-022,Diseño Instruccional,Continua,Paula Cardona
+8,CON-030,Introducción a Python,Continua,Mateo Valencia
