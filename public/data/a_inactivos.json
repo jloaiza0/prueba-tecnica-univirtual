@@ -1,0 +1,331 @@
+[
+  {
+    "nombre": "Valentina Vargas",
+    "correo": "valentina.vargas65@utp.edu.co",
+    "curso": "Bases de Datos I",
+    "ultimo_acceso": null,
+    "dias_sin_ingresar": 106
+  },
+  {
+    "nombre": "Gabriela Zapata",
+    "correo": "gabriela.zapata65@utp.edu.co",
+    "curso": "Fundamentos de Programación",
+    "ultimo_acceso": null,
+    "dias_sin_ingresar": 100
+  },
+  {
+    "nombre": "Esteban Marín",
+    "correo": "esteban.marin18@utp.edu.co",
+    "curso": "Fundamentos de Programación",
+    "ultimo_acceso": null,
+    "dias_sin_ingresar": 99
+  },
+  {
+    "nombre": "Luisa Hernández",
+    "correo": "luisa.hernandez55@utp.edu.co",
+    "curso": "Estadística Aplicada",
+    "ultimo_acceso": null,
+    "dias_sin_ingresar": 98
+  },
+  {
+    "nombre": "Mateo Henao",
+    "correo": "mateo.henao75@utp.edu.co",
+    "curso": "Analítica de Datos",
+    "ultimo_acceso": null,
+    "dias_sin_ingresar": 98
+  },
+  {
+    "nombre": "Santiago Restrepo",
+    "correo": "santiago.restrepo77@utp.edu.co",
+    "curso": "Fundamentos de Programación",
+    "ultimo_acceso": null,
+    "dias_sin_ingresar": 98
+  },
+  {
+    "nombre": "Isabella Muñoz",
+    "correo": "isabella.munoz2@utp.edu.co",
+    "curso": "Diseño Instruccional",
+    "ultimo_acceso": null,
+    "dias_sin_ingresar": 97
+  },
+  {
+    "nombre": "Daniela Arias",
+    "correo": "daniela.arias62@utp.edu.co",
+    "curso": "Gestión de Proyectos TI",
+    "ultimo_acceso": null,
+    "dias_sin_ingresar": 96
+  },
+  {
+    "nombre": "Alejandro Osorio",
+    "correo": "alejandro.osorio34@utp.edu.co",
+    "curso": "Analítica de Datos",
+    "ultimo_acceso": null,
+    "dias_sin_ingresar": 94
+  },
+  {
+    "nombre": "Valentina Vargas",
+    "correo": "valentina.vargas65@utp.edu.co",
+    "curso": "Analítica de Datos",
+    "ultimo_acceso": null,
+    "dias_sin_ingresar": 94
+  },
+  {
+    "nombre": "Julián Henao",
+    "correo": "julian.henao14@utp.edu.co",
+    "curso": "Excel Intermedio",
+    "ultimo_acceso": null,
+    "dias_sin_ingresar": 93
+  },
+  {
+    "nombre": "Laura Cardona",
+    "correo": "laura.cardona76@utp.edu.co",
+    "curso": "Excel Intermedio",
+    "ultimo_acceso": null,
+    "dias_sin_ingresar": 91
+  },
+  {
+    "nombre": "Natalia Torres",
+    "correo": "natalia.torres66@utp.edu.co",
+    "curso": "Fundamentos de Programación",
+    "ultimo_acceso": null,
+    "dias_sin_ingresar": 91
+  },
+  {
+    "nombre": "Valentina Valencia",
+    "correo": "valentina.valencia6@utp.edu.co",
+    "curso": "Bases de Datos I",
+    "ultimo_acceso": null,
+    "dias_sin_ingresar": 91
+  },
+  {
+    "nombre": "Felipe Martínez",
+    "correo": "felipe.martinez57@utp.edu.co",
+    "curso": "Fundamentos de Programación",
+    "ultimo_acceso": null,
+    "dias_sin_ingresar": 89
+  },
+  {
+    "nombre": "Sofía Castro",
+    "correo": "sofia.castro49@utp.edu.co",
+    "curso": "Diseño Instruccional",
+    "ultimo_acceso": null,
+    "dias_sin_ingresar": 89
+  },
+  {
+    "nombre": "Gabriela Giraldo",
+    "correo": "gabriela.giraldo54@utp.edu.co",
+    "curso": "Diseño Instruccional",
+    "ultimo_acceso": "2026-09-06",
+    "dias_sin_ingresar": 70
+  },
+  {
+    "nombre": "Daniela López",
+    "correo": "daniela.lopez52@utp.edu.co",
+    "curso": "Estadística Aplicada",
+    "ultimo_acceso": "2026-09-07",
+    "dias_sin_ingresar": 69
+  },
+  {
+    "nombre": "Luisa Gómez",
+    "correo": "luisa.gomez76@utp.edu.co",
+    "curso": "Diseño Instruccional",
+    "ultimo_acceso": "2026-09-09",
+    "dias_sin_ingresar": 67
+  },
+  {
+    "nombre": "Gabriela Ramírez",
+    "correo": "gabriela.ramirez61@utp.edu.co",
+    "curso": "Bases de Datos I",
+    "ultimo_acceso": "2026-09-12",
+    "dias_sin_ingresar": 64
+  },
+  {
+    "nombre": "Santiago Restrepo",
+    "correo": "santiago.restrepo77@utp.edu.co",
+    "curso": "Analítica de Datos",
+    "ultimo_acceso": "2026-09-15",
+    "dias_sin_ingresar": 61
+  },
+  {
+    "nombre": "Mariana Rodríguez",
+    "correo": "mariana.rodriguez38@utp.edu.co",
+    "curso": "Analítica de Datos",
+    "ultimo_acceso": "2026-09-16",
+    "dias_sin_ingresar": 60
+  },
+  {
+    "nombre": "Nicolás Cardona",
+    "correo": "nicolas.cardona56@utp.edu.co",
+    "curso": "Bases de Datos I",
+    "ultimo_acceso": "2026-09-17",
+    "dias_sin_ingresar": 59
+  },
+  {
+    "nombre": "Esteban Osorio",
+    "correo": "esteban.osorio34@utp.edu.co",
+    "curso": "Excel Intermedio",
+    "ultimo_acceso": "2026-09-18",
+    "dias_sin_ingresar": 58
+  },
+  {
+    "nombre": "Nicolás Cardona",
+    "correo": "nicolas.cardona56@utp.edu.co",
+    "curso": "Gestión de Proyectos TI",
+    "ultimo_acceso": "2026-09-19",
+    "dias_sin_ingresar": 57
+  },
+  {
+    "nombre": "Paula Cardona",
+    "correo": "paula.cardona9@utp.edu.co",
+    "curso": "Diseño Instruccional",
+    "ultimo_acceso": "2026-09-25",
+    "dias_sin_ingresar": 51
+  },
+  {
+    "nombre": "Esteban Castro",
+    "correo": "esteban.castro47@utp.edu.co",
+    "curso": "Excel Intermedio",
+    "ultimo_acceso": "2026-09-26",
+    "dias_sin_ingresar": 50
+  },
+  {
+    "nombre": "Esteban Giraldo",
+    "correo": "esteban.giraldo33@utp.edu.co",
+    "curso": "Diseño Instruccional",
+    "ultimo_acceso": "2026-09-26",
+    "dias_sin_ingresar": 50
+  },
+  {
+    "nombre": "Juliana Osorio",
+    "correo": "juliana.osorio63@utp.edu.co",
+    "curso": "Bases de Datos I",
+    "ultimo_acceso": "2026-10-03",
+    "dias_sin_ingresar": 43
+  },
+  {
+    "nombre": "Juliana Restrepo",
+    "correo": "juliana.restrepo65@utp.edu.co",
+    "curso": "Diseño Instruccional",
+    "ultimo_acceso": "2026-10-03",
+    "dias_sin_ingresar": 43
+  },
+  {
+    "nombre": "Mateo Díaz",
+    "correo": "mateo.diaz51@utp.edu.co",
+    "curso": "Fundamentos de Programación",
+    "ultimo_acceso": "2026-10-04",
+    "dias_sin_ingresar": 42
+  },
+  {
+    "nombre": "Samuel Restrepo",
+    "correo": "samuel.restrepo91@utp.edu.co",
+    "curso": "Analítica de Datos",
+    "ultimo_acceso": "2026-10-06",
+    "dias_sin_ingresar": 40
+  },
+  {
+    "nombre": "Manuela Cardona",
+    "correo": "manuela.cardona15@utp.edu.co",
+    "curso": "Gestión de Proyectos TI",
+    "ultimo_acceso": "2026-10-08",
+    "dias_sin_ingresar": 38
+  },
+  {
+    "nombre": "Gabriela López",
+    "correo": "gabriela.lopez15@utp.edu.co",
+    "curso": "Estadística Aplicada",
+    "ultimo_acceso": "2026-10-10",
+    "dias_sin_ingresar": 36
+  },
+  {
+    "nombre": "Esteban Torres",
+    "correo": "esteban.torres87@utp.edu.co",
+    "curso": "Analítica de Datos",
+    "ultimo_acceso": "2026-10-13",
+    "dias_sin_ingresar": 33
+  },
+  {
+    "nombre": "Valentina Valencia",
+    "correo": "valentina.valencia6@utp.edu.co",
+    "curso": "Estadística Aplicada",
+    "ultimo_acceso": "2026-10-15",
+    "dias_sin_ingresar": 31
+  },
+  {
+    "nombre": "Luisa Hernández",
+    "correo": "luisa.hernandez55@utp.edu.co",
+    "curso": "Bases de Datos I",
+    "ultimo_acceso": "2026-10-16",
+    "dias_sin_ingresar": 30
+  },
+  {
+    "nombre": "Felipe Arias",
+    "correo": "felipe.arias70@utp.edu.co",
+    "curso": "Analítica de Datos",
+    "ultimo_acceso": "2026-10-17",
+    "dias_sin_ingresar": 29
+  },
+  {
+    "nombre": "Juliana Osorio",
+    "correo": "juliana.osorio63@utp.edu.co",
+    "curso": "Fundamentos de Programación",
+    "ultimo_acceso": "2026-10-18",
+    "dias_sin_ingresar": 28
+  },
+  {
+    "nombre": "Gabriela Giraldo",
+    "correo": "gabriela.giraldo54@utp.edu.co",
+    "curso": "Analítica de Datos",
+    "ultimo_acceso": "2026-10-19",
+    "dias_sin_ingresar": 27
+  },
+  {
+    "nombre": "Alejandro Osorio",
+    "correo": "alejandro.osorio34@utp.edu.co",
+    "curso": "Bases de Datos I",
+    "ultimo_acceso": "2026-10-21",
+    "dias_sin_ingresar": 25
+  },
+  {
+    "nombre": "Esteban Osorio",
+    "correo": "esteban.osorio34@utp.edu.co",
+    "curso": "Gestión de Proyectos TI",
+    "ultimo_acceso": "2026-10-22",
+    "dias_sin_ingresar": 24
+  },
+  {
+    "nombre": "Miguel Cardona",
+    "correo": "miguel.cardona97@utp.edu.co",
+    "curso": "Bases de Datos I",
+    "ultimo_acceso": "2026-10-23",
+    "dias_sin_ingresar": 23
+  },
+  {
+    "nombre": "Nicolás Henao",
+    "correo": "nicolas.henao63@utp.edu.co",
+    "curso": "Fundamentos de Programación",
+    "ultimo_acceso": "2026-10-23",
+    "dias_sin_ingresar": 23
+  },
+  {
+    "nombre": "Tomás Torres",
+    "correo": "tomas.torres31@utp.edu.co",
+    "curso": "Gestión de Proyectos TI",
+    "ultimo_acceso": "2026-10-27",
+    "dias_sin_ingresar": 19
+  },
+  {
+    "nombre": "Luisa Díaz",
+    "correo": "luisa.diaz34@utp.edu.co",
+    "curso": "Estadística Aplicada",
+    "ultimo_acceso": "2026-10-28",
+    "dias_sin_ingresar": 18
+  },
+  {
+    "nombre": "Felipe Arias",
+    "correo": "felipe.arias70@utp.edu.co",
+    "curso": "Gestión de Proyectos TI",
+    "ultimo_acceso": "2026-10-29",
+    "dias_sin_ingresar": 17
+  }
+]

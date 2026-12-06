@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estudiantes inactivos</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="encabezado">
+    <h1>Estudiantes inactivos</h1>
+    <p>
+      Matrículas con más de 14 días sin ingresar al curso, o en las que el estudiante nunca ingresó.
+      Fecha de corte: <strong>2026-11-15</strong>.
+    </p>
+  </header>
+
+  <main>
+    <!-- Pestañas: cada una carga su fuente de datos la primera vez que se abre -->
+    <div class="pestanas" role="tablist" aria-label="Fuente de datos">
+      <button type="button" role="tab" id="tab-json" aria-controls="panel-json"
+              aria-selected="true" tabindex="0" data-url="/data/a_inactivos.json">
+        Resultado (JSON)
+      </button>
+      <button type="button" role="tab" id="tab-bd" aria-controls="panel-bd"
+              aria-selected="false" tabindex="-1" data-url="/api/inactivos">
+        Base de datos (en vivo)
+      </button>
+    </div>
+
+    <section id="panel-json" role="tabpanel" aria-labelledby="tab-json" tabindex="0"></section>
+    <section id="panel-bd" role="tabpanel" aria-labelledby="tab-bd" tabindex="0" hidden></section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+/* Estilos de la página de la consulta (a): sobrios, con la tipografía del sistema.
+   Los colores y el aspecto se definen una sola vez arriba, en variables, y el resto del
+   archivo las usa. Para cambiar un color, basta con editarlo en :root. */
+
+/* Paleta. Los grises del texto tienen contraste suficiente para leerse bien sobre blanco;
+   el azul del acento se usa solo para el contorno de foco. */
+:root {
+  --texto: #1f2933;
+  --texto-suave: #6b7280;       /* Textos secundarios: subtítulo, contador, "Cargando..." */
+  --borde: #d9dee4;
+  --fondo: #ffffff;
+  --fondo-alt: #f5f7f9;         /* Filas pares de la tabla */
+  --fondo-encabezado: #eef1f4;
+  --acento: #1d4ed8;
+  --error: #b42318;
+  --error-fondo: #fef3f2;
+}
+
+/* Con border-box, el ancho de un elemento incluye su relleno y su borde: un bloque de
+   width 100% con padding no se sale de la pantalla. */
+* { box-sizing: border-box; }
+
+/* font-family usa la fuente propia de cada sistema (San Francisco, Segoe UI, Roboto...):
+   carga al instante porque no hay que descargar nada. */
+body {
+  margin: 0;
+  padding: 1.5rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--texto);
+  background: var(--fondo);
+}
+
+/* El contenido se limita a 1100px y se centra con margin auto, para que en pantallas
+   grandes las líneas no queden demasiado largas. */
+.encabezado, main {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.encabezado h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.5rem;
+}
+
+.encabezado p {
+  margin: 0 0 1.25rem;
+  color: var(--texto-suave);
+}
+
+/* --- Pestañas --- */
+
+/* La línea inferior del contenedor hace de base sobre la que se apoyan las pestañas. */
+.pestanas {
+  display: flex;
+  gap: 0.25rem;
+  border-bottom: 1px solid var(--borde);
+  margin-bottom: 1rem;
+}
+
+/* font: inherit hace que el botón use la letra de la página (por defecto los botones
+   usan otra). El borde transparente reserva el espacio que luego ocupará el borde visible
+   de la pestaña activa, para que al cambiar de pestaña nada se desplace.
+   margin-bottom: -1px hace que la pestaña tape la línea de .pestanas que tiene debajo,
+   y así la activa se ve unida al contenido. */
+.pestanas [role="tab"] {
+  font: inherit;
+  padding: 0.5rem 1rem;
+  border: 1px solid transparent;
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
+  background: none;
+  color: var(--texto-suave);
+  cursor: pointer;
+  margin-bottom: -1px;
+}
+
+.pestanas [role="tab"]:hover { color: var(--texto); }
+
+/* El estilo de la pestaña activa sale del atributo aria-selected, que app.js ya mantiene
+   actualizado: no hace falta una clase extra, y el aspecto no se puede desincronizar
+   del estado real. */
+.pestanas [role="tab"][aria-selected="true"] {
+  color: var(--texto);
+  background: var(--fondo);
+  border-color: var(--borde);
+  font-weight: 600;
+}
+
+/* :focus-visible muestra el contorno solo cuando se navega con teclado, no al hacer clic
+   con el ratón. El offset lo separa del borde para que no se confunda con él. */
+.pestanas [role="tab"]:focus-visible,
+[role="tabpanel"]:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 2px;
+}
+
+/* --- Filtro por curso --- */
+
+.filtro {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.filtro label { font-weight: 600; }
+
+/* max-width: 100% evita que un nombre de curso largo ensanche el select más allá
+   de la pantalla en el móvil. */
+.filtro select {
+  font: inherit;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  background: var(--fondo);
+  color: var(--texto);
+  max-width: 100%;
+}
+
+.filtro select:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 2px;
+}
+
+/* --- Estados y contador --- */
+
+.contador {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+}
+
+/* "Cargando...": discreto, porque dura un instante. */
+.estado { color: var(--texto-suave); }
+
+/* El error lleva caja, borde y fondo rojizo: no depende solo del color para destacar,
+   así se distingue también quien no percibe bien el rojo. */
+.error {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--error);
+  border-radius: 6px;
+  background: var(--error-fondo);
+  color: var(--error);
+}
+
+/* --- Tabla --- */
+
+/* Este contenedor es el que hace scroll, en las dos direcciones:
+   - A lo ancho, cuando la tabla no cabe (móvil): la página no se desborda, solo la tabla.
+   - A lo alto, por el max-height: así hay una zona con scroll propia y el encabezado
+     fijo (sticky) tiene respecto a qué quedarse pegado. Sin esta altura máxima, el scroll
+     sería el de la página entera y el encabezado no se mantendría visible dentro de la tabla. */
+.tabla-contenedor {
+  overflow: auto;
+  max-height: 70vh;
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+}
+
+/* collapse junta los bordes de celdas vecinas en una sola línea, en vez de dos. */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* nowrap mantiene cada dato en una sola línea: en pantallas angostas se prefiere
+   el scroll horizontal a que los nombres y correos se partan en varias líneas. */
+th, td {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--borde);
+}
+
+/* El encabezado queda pegado arriba al hacer scroll. Necesita un fondo sólido
+   y un z-index: si no, las filas se verían pasar por detrás de él. */
+thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--fondo-encabezado);
+  font-weight: 600;
+}
+
+/* Filas alternadas para seguir una fila con la vista a lo largo de las columnas.
+   La última no lleva línea inferior porque ya la cierra el borde del contenedor. */
+tbody tr:nth-child(even) { background: var(--fondo-alt); }
+tbody tr:last-child td { border-bottom: none; }
+
+/* Columnas numéricas: alineadas a la derecha, con dígitos del mismo ancho (tabular-nums)
+   para que las unidades y las decenas queden en columna y los valores se comparen de un vistazo. */
+.numero {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* "Nunca ingresó": en gris y cursiva para diferenciarlo de una fecha real. */
+.nunca {
+  color: var(--texto-suave);
+  font-style: italic;
+}
+
+/* --- Pantallas pequeñas --- */
+/* Menos margen y letra más chica en el título, para aprovechar el ancho del móvil. */
+@media (max-width: 600px) {
+  body { padding: 1rem; }
+  .encabezado h1 { font-size: 1.25rem; }
+  .pestanas [role="tab"] { padding: 0.5rem 0.6rem; }
+}
